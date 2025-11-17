@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 340 100% 98%;
+    --foreground: 340 20% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 340 20% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 340 20% 20%;
+
+    --primary: 340 82% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 330 81% 88%;
+    --secondary-foreground: 340 20% 20%;
+
+    --muted: 340 40% 96%;
+    --muted-foreground: 340 10% 45%;
+
+    --accent: 320 85% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 340 30% 90%;
+    --input: 340 30% 90%;
+    --ring: 340 82% 52%;
+
+    --radius: 1rem;
+    
+    --romantic: 340 82% 52%;
+    --romantic-light: 330 81% 88%;
+    --romantic-glow: 340 100% 75%;
+    --comic-accent: 280 85% 55%;
+    
+    --gradient-romantic: linear-gradient(135deg, hsl(340 82% 52%), hsl(320 85% 65%));
+    --gradient-hero: linear-gradient(180deg, hsl(340 100% 98%), hsl(330 81% 95%));
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%), hsl(330 81% 98%));
+    
+    --shadow-romantic: 0 10px 40px -10px hsl(340 82% 52% / 0.3);
+    --shadow-glow: 0 0 30px hsl(340 100% 75% / 0.5);
+    
+    --font-romantic: 'Dancing Script', cursive;
+    --font-display: 'Pacifico', cursive;
+    --font-body: 'Poppins', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 340 30% 10%;
+    --foreground: 340 100% 98%;
+
+    --card: 340 25% 15%;
+    --card-foreground: 340 100% 98%;
+
+    --popover: 340 25% 15%;
+    --popover-foreground: 340 100% 98%;
+
+    --primary: 340 82% 52%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 340 30% 20%;
+    --secondary-foreground: 340 100% 98%;
+
+    --muted: 340 30% 20%;
+    --muted-foreground: 340 50% 70%;
+
+    --accent: 320 85% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 340 30% 25%;
+    --input: 340 30% 25%;
+    --ring: 340 82% 52%;
+    
+    --romantic: 340 82% 52%;
+    --romantic-light: 330 81% 88%;
+    --romantic-glow: 340 100% 75%;
+    --comic-accent: 280 85% 55%;
+    
+    --gradient-romantic: linear-gradient(135deg, hsl(340 82% 52%), hsl(320 85% 65%));
+    --gradient-hero: linear-gradient(180deg, hsl(340 30% 10%), hsl(330 30% 15%));
+    --gradient-card: linear-gradient(135deg, hsl(340 25% 15%), hsl(330 25% 18%));
+    
+    --shadow-romantic: 0 10px 40px -10px hsl(340 82% 52% / 0.5);
+    --shadow-glow: 0 0 30px hsl(340 100% 75% / 0.6);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
